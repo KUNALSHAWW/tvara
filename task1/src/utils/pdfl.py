@@ -1,4 +1,4 @@
-import PyPDF2
+import PyPDF2 ##
 class PDFLoader:
     def load(self,path:str)->str:
         with open(path,'rb') as f:
